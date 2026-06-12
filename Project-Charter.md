@@ -4,9 +4,9 @@
 **Document Version:** v1.0
 
 ---
-## 1. Target User Personas
+1. Target User Personas
 This section defines the core user groups identified during the discovery phase.
-### 1.1 Persona: Seller(ខាងបុគ្គលិក និងមេហាងតាមសាខា)
+1.1 Persona: Seller(ខាងបុគ្គលិក និងមេហាងតាមសាខា)
 
 * **Description:**អ្នកដែលនៅប្រឈមមុខនឹងការរាប់អីវ៉ាន់ ឆែកស្តុក និងធ្វើបច្ចុប្បន្នភាពទិន្នន័យទំនិញចូល-ចេញរាល់ថ្ងៃ។
 * **Key Attributes:** [មិនសូវមានពេលច្រើនទេ ចង់បានអីលឿនៗ ចុចប៊ូតុងប៉ាច់ៗ រាយការណ៍ស្តុកភ្លាមៗ មិនចង់វាយអក្សរវែង។]
@@ -28,17 +28,17 @@ This section defines the core user groups identified during the discovery phase.
 
 ---
 
-## 2. User Interview Insights & Pain Points
+2. User Interview Insights & Pain Points
 
 *Derived from raw interview data collected on May 23, 2026.*
 
-### 2.1 Seller Insights
+ 2.1 Seller Insights
 
 * **User A:** "រាល់ថ្ងៃហ្នឹងហត់ជាងគេរឿងរាប់អីវ៉ាន់ និងផ្ទៀងលេខចុងខែហ្នឹងហ្មងបង។ លេខខុសគ្នាតិចតួច រាវរកឡើងវិលក្បាល ចំណាយពេលរាប់ម៉ោង។ បើ Bot អាចលោតប្រាប់ពេលអីវ៉ាន់សល់ក្រោម ១០គ្រាប់គឺដឹងតែអ៊ែមហ្មង។"
 * **User B:** "ពេលខ្លះភ្ញៀវណែនហាង ដៃវាយផង ភ្នែកមើលភ្ញៀវផង អាចនឹងច្រឡំដៃវាយលេខខុសចូលប្រព័ន្ធ។ ចង់បានប៊ូតុង 'លុបចោល' ឬ Reset អីចឹងទៅ ចុចភ្លាម វាយឡើងវិញភ្លាម មិនបាច់ភ័យខ្លាចទិន្នន័យខូច។"
 * **User C:** "រាល់ដងបើមានអីវ៉ាន់ខូច ឬហួសដេត គឺត្រូវសរសេរចូលក្រដាស ឬប្រាប់ក្នុងគ្រុប Telegram រង់ចាំគេកាត់ស្តុកចេញ។ បើ Bot ថ្មីហ្នឹង មានមុខងារឲ្យថតរូបទំនិញខូចផ្ញើចូលហ្មង គឺស្រួលខ្លាំង ចំណេញពេល។"
 
-### 2.2 Buyer Insights
+2.2 Buyer Insights
 
 * **User A:** "រាល់ដងបើចង់ដឹងថាអីវ៉ាន់សល់អត់ ត្រូវដើរទៅមើលធ្នើរផ្ទាល់ ឬរង់ចាំបុគ្គលិកបើកម៉ាស៊ីនឆែក។ ពេលខ្លះក្នុងម៉ាស៊ីនឃើញសល់ ដល់ដើរទៅយកស្រាប់តែអស់រលីង ធ្វើឱ្យខាតពេល និងខកចិត្តខ្លាំង។"
 * **User B:** "ខ្ញុំចង់វាយរកទំនិញជា 'ឈ្មោះអីវ៉ាន់' ស្រួលជាង ព្រោះកូដទំនិញខ្លះវាវែងពេកចាំអត់អស់ទេ។ លុះពេលវាយរកឃើញហើយ ចង់ឱ្យលោតប្រាប់ភ្លាមថា សល់ប៉ុន្មានគ្រាប់ និងតម្លៃប៉ុន្មាន។"
@@ -46,11 +46,11 @@ This section defines the core user groups identified during the discovery phase.
 
 ---
 
-## 3. Functional Feature Summary
+ 3. Functional Feature Summary
 
 This section translates user needs into high-level features, structured by user role.
 
-### 3.1 Buyer Features
+ 3.1 Buyer Features
 
 | Feature ID | Feature Name | Description | Priority (High/Med/Low) |
 | --- | --- | --- | --- |
@@ -59,7 +59,7 @@ This section translates user needs into high-level features, structured by user 
 
 | **REQ-B03** | [Khmer Language Interface] | As a Buyer, I want  [the bot to speak in Khmer] so that I can [easily read and use it without language barriers.]. | Low |
 
-### 3.2 Seller Features
+ 3.2 Seller Features
 
 | Feature ID | Feature Name | Description | Priority (High/Med/Low) |
 | --- | --- | --- | --- |
@@ -70,7 +70,7 @@ This section translates user needs into high-level features, structured by user 
 
 ---
 
-## 4. Next Steps & Traceability
+ 4. Next Steps & Traceability
 
 * [ ] Map features to technical sprint tasks.
 * [ ] Create UI/UX wireframes for high-priority features (REQ-B01, REQ-S01).
