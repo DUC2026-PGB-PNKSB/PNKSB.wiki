@@ -1,17 +1,17 @@
-# Project Charter (Revised Week 5)
+Project Charter (Revised Week 5)
 
-## 1. Problem Statement
+ 1. Problem Statement
 បច្ចុប្បន្ន SME (ហាងលក់ទំនិញ ឬឃ្លាំងស្តុក) កំពុងជួបបញ្ហាលំបាកក្នុងការគ្រប់គ្រងចំនួនទំនិញដែលនៅសល់ ជាពិសេសនៅពេលចុះទៅពិនិត្យផ្ទាល់ក្នុងឃ្លាំង។ ការប្រើប្រាស់ Website ឬ App ខ្នាតធំមានភាពស្មុគស្មាញ ត្រូវការអ៊ីនធឺណិតល្បឿនលឿន និងពិបាកប្រើលើទូរសព្ទដៃខណៈពេលកំពុងលើកដាក់ទំនិញ។ Smart-stock-bot នឹងដោះស្រាយបញ្ហានេះដោយផ្តល់នូវចំណុចប្រទាក់សាមញ្ញបំផុតតាមរយៈ Telegram ដែលជាកម្មវិធីគ្រប់គ្នាមានស្រាប់ ងាយស្រួលឆែកស្តុកបានគ្រប់ពេលវេលា និងចំណាយដើមទុនទាបបំផុត។
 
-## 2. Project Objectives (SMART)
+ 2. Project Objectives (SMART)
 * **Specific:** បង្កើត Bot ដែលអាចឱ្យម្ចាស់ហាងបញ្ចូលទិន្នន័យទំនិញ (Stock-in) ដកទំនិញចេញ (Stock-out) និងឆែកបញ្ជីទំនិញជិតអស់តាមរយៈ Telegram។
 * **Measurable:** Bot ត្រូវតែអាចឆ្លើយតប (Response time) ក្នុងរង្វង់តិចជាង ២ វិនាទី និងអាចទាញទិន្នន័យពី MongoDB មកបង្ហាញបានត្រឹមត្រូវ ១០០%។
 * **Achievable:** ដោយប្រើប្រាស់ Node.js សម្រាប់ Bot Logic និង Python សម្រាប់របាយការណ៍ គម្រោងនេះអាចសម្រេចបានតាមបច្ចេកទេសក្នុងរយៈពេល ៧ សប្តាហ៍។
 * **Relevant:** វាដោះស្រាយបញ្ហា "ភ្លេចចំនួនស្តុក" និង "ការបាត់បង់ទំនិញ" សម្រាប់ SME ដែលមិនទាន់មានប្រព័ន្ធ POS ទំនើប។
 * **Time-bound:** ត្រូវបញ្ចប់ការផលិត និងធ្វើតេស្តសាកល្បងឱ្យរួចរាល់ត្រឹមសប្តាហ៍ទី ១២។
 
-## 3. Scope Boundaries
-### In-Scope (Features we WILL build)
+ 3. Scope Boundaries
+  In-Scope (Features we WILL build)
 * User Authentication: ការកំណត់សិទ្ធិប្រើប្រាស់សម្រាប់ Admin និងបុគ្គលិក (Staff)។
 
 * Stock Management: ការបញ្ចូលឈ្មោះទំនិញ, SKU, តម្លៃ និងចំនួន (CRUD)។
@@ -20,14 +20,14 @@
 
 Simple Analytics: ការប្រើ Python script ដើម្បីទាញជារបាយការណ៍លក់ប្រចាំសប្តាហ៍ជា PDF ឬរូបភាព។
 
-### Out-of-Scope (Features we will NOT build)
+ Out-of-Scope (Features we will NOT build)
 * Direct Payment Gateway: មិនទាន់មានការបង់ប្រាក់តាមកាតធនាគារក្នុង Bot ឡើយ (ត្រឹមតែជូនដំណឹងពីការលក់)។
 
 * Multi-warehouse Support: គ្រប់គ្រងបានតែឃ្លាំង ឬស្តុកតែមួយកន្លែងប៉ុណ្ណោះ។
 
 * AI Forecasting: មិនទាន់មានការទាយទុកមុនពីចំនួនលក់នាពេលអនាគតឡើយ។
 
-## 4. Technical Constraints
+ 4. Technical Constraints
 * **Budget:** ប្រើប្រាស់ Open Source Tools (Node.js, Python, MongoDB Community Edition) ដើម្បីរក្សាចំណាយឱ្យនៅកម្រិតទាបបំផុត (ក្រោម $៥,០០០)។
 * **Platform:** ដំណើរការផ្តាច់មុខលើ Telegram Bot API។
 * **Database:** ប្រើប្រាស់ MongoDB ដើម្បីរក្សាទុក User Sessions និងប្រវត្តិប្រតិបត្តិការ (Transaction Logs) ឱ្យមានសុវត្ថិភាព និងងាយស្រួលពង្រីក (Scalability)។
