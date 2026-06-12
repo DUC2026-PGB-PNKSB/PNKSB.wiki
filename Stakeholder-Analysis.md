@@ -15,7 +15,7 @@ This document outlines the key stakeholders influencing the development of the `
 
  📈 Management Strategy Implementation
 
-### 👑 1. SME Owner (Manage Closely)
+👑 1. SME Owner (Manage Closely)
 * **Objective:** Keep the owner aligned with software features without overwhelming them with source code.
 * **Action:** Provide high-level progress updates inside the GitHub Wiki during milestone audits and demonstrate Figma prototypes for verification.
 
