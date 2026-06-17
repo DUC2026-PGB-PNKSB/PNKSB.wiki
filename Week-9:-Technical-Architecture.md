@@ -7,6 +7,7 @@ This page documents the technical architectural refactoring of **SmartStockBot**
 ## 📂 1. Repository Structural Alignment
 
 Our codebase consolidates processing logic directly inside the presentation context (`bot/handlers/`) to maintain an agile framework execution loop. Below is the exact structural architecture matching our live project deployment:
+
 SmartStockBot/
 ├── bot/                           # កូដស្នូលរបស់ Telegram Bot
 │   ├── database/
@@ -26,6 +27,8 @@ SmartStockBot/
 ├── run_polling.py                 # ឯកសារសម្រាប់ចាប់ផ្តើមដំណើរការ Bot
 ├── schema.sql                     # ទម្រង់ Database Tables
 └── README.md                      # ឯកសារជំនួយ
+
+
 ---
 
 ## 🔄 2. Interaction Lifecycle & Logic Processing Flow
@@ -34,13 +37,12 @@ The flowchart below displays how transaction records are captured, parsed, and c
 
 ```mermaid
 graph TD
-    User([🧑 Owner / Store Management]) -->|1. Presses '📊 របាយការណ៍ប្រចាំថ្ងៃ'| Router[bot/handlers/owner_handlers.py]
+    User([🧑 Owner / Store Management]) -->|1. Presses 📊 របាយការណ៍ប្រចាំថ្ងៃ| Router[bot/handlers/owner_handlers.py]
     
-    subgraph Unified Execution Block (owner_handlers.py)
+    subgraph Unified Execution Block
         Router -->|2. Check FSM State| FSM{Waiting For Date?}
-        FSM -->|Valid State Context| DB_Call[3. Fetch Query directly via supabase_client]
+        FSM -->|Valid State Context| DB_Call[3. Fetch Query via supabase_client]
         DB_Call -->|4. Return JSON Rows| Data_Loop[5. Local Matrix Calculation Loops]
-        Note over Data_Loop: Computes Total Income, Sold Item Quantity,<br/>and logs Damage/Delete variations
         Data_Loop -->|6. Compile Text UI String| UI_Format[Dynamic Markdown Compiler]
     end
     
