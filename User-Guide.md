@@ -52,6 +52,7 @@ When authorized under the **Staff** security state context, the bot structural l
 
 ## 🔄 2. Dynamic Transaction Lifecycle (No-Typing Workflow)
 The structural flow diagram below outlines the system processing lifecycle when executing item checks, cart accumulation, and point-of-sale (POS) settlement entirely via UI buttons:
+```mermaid
 graph TD
     User([🧑 User Session]) -->|1. Presses '🔍 ស្វែងរក / ពិនិត្យស្តុក'| ReplyKB[Reply Keyboard Event]
     ReplyKB -->|2. Triggers Multi-Row Query| Handler[staff_handlers.py / owner_handlers.py]
@@ -73,7 +74,7 @@ graph TD
     
     DB_Commit -->|9. Refresh UI via editMessageText| TargetReply([🎉 Receipt Compiled Successfully!]
 
- `````
+ ````
 
 ## 🛡️ 3. Architectural Verification Checklist (For Academic Audit)
 Elimination of Typed Arguments: Users are completely restricted from passing open string parameters for catalog lookups. All selection loops are safely executed via compact inline tokenized objects (action_name:target_id).
