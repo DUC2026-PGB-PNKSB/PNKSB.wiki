@@ -6,11 +6,11 @@ By upgrading our presentation models from legacy text command strings to reactiv
 
 ---
 
-## 🛠️ 1. Complete System Interface Layout Maps (Textual Button Trees)
+🛠️ 1. Complete System Interface Layout Maps (Textual Button Trees)
 
 Below are the operational structural matrices mapped directly to the active system message handlers (`bot/handlers/`) and dynamic keyboard modules:
 
-### 👑 A. Owner Control Matrix (ផ្ទាំងគ្រប់គ្រងសម្រាប់ម្ចាស់ហាង)
+👑 A. Owner Control Matrix (ផ្ទាំងគ្រប់គ្រងសម្រាប់ម្ចាស់ហាង)
 When authorized as an **Owner**, the bot replaces the default system keyboard with a unified multi-column command grid split across pagination nodes:
 
 * **Menu Page 1 Layout:**
@@ -38,7 +38,7 @@ When authorized as an **Owner**, the bot replaces the default system keyboard wi
     └───────────────────────────────────────────────────────────────┘
     `````
 
-### 🧑‍💼 B. Staff Operational Matrix (ផ្ទាំងសម្រាប់បុគ្គលិក)
+##🧑‍💼 B. Staff Operational Matrix (ផ្ទាំងសម្រាប់បុគ្គលិក)
 When authorized under the **Staff** security state context, the bot structural layout restricts administrative loops, displaying only fast execution point-of-sale commands:
 
 ```text
