@@ -1,49 +1,77 @@
-# 📚 Smart-stock-bot User Guide
+# 📖 SmartStockBot - Interactive User Guide (Week 10)
 
-Welcome to the official User Guide for the **Smart-stock-bot**. This guide will walk you through how to connect with our bot, interact with it seamlessly, and understand how the system processes your requests.
+Welcome to the official User Guide for **SmartStockBot**. This deployment documentation maps out the non-textual interaction mechanics engineered for both Store Owners and Staff Members. 
 
----
-
-🚀 1. Getting Started
-
-To begin interacting with the Smart-stock-bot, follow these simple steps:
-1. Open your Telegram app and search for `@Smart_stock_bot` (or click on the provided bot link).
-2. Press the **Start** button at the bottom of the chat, or manually type and send the `/start` command.
-3. The bot will welcome you and present a quick overview of available features.
+By upgrading our presentation models from legacy text command strings to reactive hardware button matrices (Reply/Inline Keyboards), we have achieved a zero-typography error rate.
 
 ---
 
-🛠️ 2. Available Commands Guide
+## 🛠️ 1. Complete System Interface Layout Maps (Textual Button Trees)
 
-The bot operates primarily on standard commands. Use the table below as a quick reference:
+Below are the operational structural matrices mapped directly to the active system message handlers (`bot/handlers/`) and dynamic keyboard modules:
 
-| Command | Description | Example Usage |
-| :--- | :--- | :--- |
-| `/start` | Initializes the bot, registers your User ID, and sends a welcome message. | `/start` |
-| `/help` | Displays a detailed list of all available commands and troubleshooting tips. | `/help` |
-| `/price [ticker]` | Fetches and displays the real-time or latest closing market price of a stock. | `/price AAPL` or `/price TSLA` |
-| `/alert [ticker] [price]` | Sets a personalized trigger. The bot notifies you when the stock hits this target. | `/alert NVDA 120` |
-| `/watchlist` | Retrieves and displays all stock tickers currently saved under your profile. | `/watchlist` |
+### 👑 A. Owner Control Matrix (ផ្ទាំងគ្រប់គ្រងសម្រាប់ម្ចាស់ហាង)
+When authorized as an **Owner**, the bot replaces the default system keyboard with a unified multi-column command grid split across pagination nodes:
 
----
+* **Menu Page 1 Layout:**
+    ```text
+    ┌───────────────────────────────┬───────────────────────────────┐
+    │ 🔍 ស្វែងរក / ពិនិត្យស្តុក        │ 📷 ស្កេនបាកូដ                  │
+    ├───────────────────────────────┼───────────────────────────────┤
+    │ 🛒 បង់ប្រាក់រហ័ស               │ ⚠️ រាយការណ៍ទំនិញខូច            │
+    ├───────────────────────────────┼───────────────────────────────┤
+    │ 📊 របាយការណ៍ប្រចាំថ្ងៃ         │ 📅 របាយការណ៍ប្រចាំខែ        │
+    ├───────────────────────────────┼───────────────────────────────┤
+    │ 📥 ទាញយកជា Excel              │ ⚙️ កែប្រែស្តុកច្រើនដង          │
+    └───────────────────────────────┴───────────────────────────────┘
+    ```
+* **Menu Page 2 Layout (Pagination):**
+    ```text
+    ┌───────────────────────────────┬───────────────────────────────┐
+    │ 📥 ទាញយកជា Excel              │ ⚙️ កែប្រែស្តុកច្រើនដង          │
+    ├───────────────────────────────┼───────────────────────────────┤
+    │ ➕ បន្ថែមទំនិញថ្មី               │ 🏢 ការកំណត់សាខា               │
+    ├───────────────────────────────┼───────────────────────────────┤
+    │ 📋 មើលបញ្ជីទំនិញទាំងអស់        │ 📜 ប្រវត្តិនៃការកែប្រែស្តុក     │
+    ├───────────────────────────────┴───────────────────────────────┤
+    │                        🗑️ លុបទំនិញចោល                         │
+    └───────────────────────────────────────────────────────────────┘
+    ```
 
-🔄 3. Multi-Step Interactive Flows
+### 🧑‍💼 B. Staff Operational Matrix (ផ្ទាំងសម្រាប់បុគ្គលិក)
+When authorized under the **Staff** security state context, the bot structural layout restricts administrative loops, displaying only fast execution point-of-sale commands:
 
-The Smart-stock-bot is designed to handle smooth, conversational multi-step interactions. Here is an example of how the bot guides you step-by-step when configuring a price alert:
-> 💡 **Behind the Scenes:** During this interactive flow, the system maps your responses directly to dedicated logic branches on the backend and updates your session state fields in the database in real-time.
+```text
+┌───────────────────────────────┬───────────────────────────────┐
+│ 🔍 ស្វែងរក / ពិនិត្យស្តុក        │ 📷 ស្កេនបាកូដ                  │
+├───────────────────────────────┼───────────────────────────────┤
+│ 🛒 បង់ប្រាក់រហ័ស               │ ⚠️ រាយការណ៍ទំនិញខូច            │
+└───────────────────────────────┴───────────────────────────────┘
+## 🔄 2. Dynamic Transaction Lifecycle (No-Typing Workflow)
+The structural flow diagram below outlines the system processing lifecycle when executing item checks, cart accumulation, and point-of-sale (POS) settlement entirely via UI buttons:
+graph TD
+    User([🧑 User Session]) -->|1. Presses '🔍 ស្វែងរក / ពិនិត្យស្តុក'| ReplyKB[Reply Keyboard Event]
+    ReplyKB -->|2. Triggers Multi-Row Query| Handler[staff_handlers.py / owner_handlers.py]
+    
+    subgraph UI Generation Context
+        Handler -->|3. Query Stock States| Database[(Supabase DB)]
+        Database -->|4. Return Live Arrays| GridBuilder[bot/ui/keyboards.py]
+        GridBuilder -->|5. Render Native Grid| InlineKB{Dynamic Inline Catalog}
+    end
+    
+    InlineKB -->|6. Click Inline Button 'add_to_cart:prod_id'| CallbackRouter[Callback Query Parser]
+    
+    subgraph Atomic Validation & Security
+        CallbackRouter -->|7. Instantly Fire answerCallbackQuery| ClearSpinner[Clear Telegram Spinner]
+        CallbackRouter -->|8. Mutex Status Check| RaceCondition{Is Order Processed?}
+        RaceCondition -->|Yes - Abort Exploit| Alert[Show Alert: Already Completed!]
+        RaceCondition -->|No - Safe Loop| DB_Commit[Execute Database State Update]
+    end
+    
+    DB_Commit -->|9. Refresh UI via editMessageText| TargetReply([🎉 Receipt Compiled Successfully!])
+## 🛡️ 3. Architectural Verification Checklist (For Academic Audit)
+Elimination of Typed Arguments: Users are completely restricted from passing open string parameters for catalog lookups. All selection loops are safely executed via compact inline tokenized objects (action_name:target_id).
 
----
+Double-Click Exploits Defeated: Background data streams perform resource-state lookups before computing state modifications. Secondary query updates matching a historical signature block drop out safely, protecting ledger accounting records.
 
-⚠️ 4. Runtime Integrity & Error Handling
-
-To ensure a continuous and stable experience, the bot is equipped with a **Graceful Rollback** mechanism. If bad input is detected, the system will reject the action safely without crashing or locking up your workflow:
-
-🔍 Case 1: Invalid Stock Ticker
-* **What happens:** If you request a price or set an alert for a non-existent stock ticker (e.g., `/price INVALIDTEXT`), the bot will validate this against our financial API.
-* **System Response:** Instead of freezing, the bot will safely abort the operation and reply: 
-  * ❌ *"Error: The ticker 'INVALIDTEXT' could not be found. Please check the spelling and try again."*
-
- 🔢 Case 2: Incorrect Data Types
-* **What happens:** If you enter text where a numeric value is strictly required (e.g., setting a price target to an alphabetical word like `/alert AAPL abc`).
-* **System Response:** The database state machine flags the error, discards the bad input (rolls back the state), and prompts you nicely:
-  * ❌ *"Error: Please enter a valid number for the price target."*
+Graceful Spinner Compliance: Every active callback query subscription invokes an instant context response acknowledgment, resolving UI loading latency indicators on consumer endpoint interfaces.
