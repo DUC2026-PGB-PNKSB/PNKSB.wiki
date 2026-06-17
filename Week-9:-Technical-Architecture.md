@@ -32,7 +32,8 @@ SmartStockBot/
 ├── run_polling.py                 # ឯកសារចម្បងសម្រាប់ចាប់ផ្តើមដំណើរការ Bot (Bootstrap)
 ├── schema.sql                     # ទម្រង់រចនាសម្ព័ន្ធតារាង Database Tables (DDL)
 └── README.md                      # ឯកសារណែនាំពីការដំឡើង និងប្រើប្រាស់គម្រោង
----
+
+ `````
 
 ## 🔄 2. Interaction Lifecycle & Logic Processing Flow
 The flowchart below displays how transaction records are captured, parsed, and calculated within the unified state execution architecture inside owner_handlers.py:
