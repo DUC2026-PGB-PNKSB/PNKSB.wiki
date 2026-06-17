@@ -36,7 +36,7 @@ When authorized as an **Owner**, the bot replaces the default system keyboard wi
     ├───────────────────────────────┴───────────────────────────────┤
     │                        🗑️ លុបទំនិញចោល                         │
     └───────────────────────────────────────────────────────────────┘
-    ```
+    `````
 
 ### 🧑‍💼 B. Staff Operational Matrix (ផ្ទាំងសម្រាប់បុគ្គលិក)
 When authorized under the **Staff** security state context, the bot structural layout restricts administrative loops, displaying only fast execution point-of-sale commands:
@@ -47,6 +47,9 @@ When authorized under the **Staff** security state context, the bot structural l
 ├───────────────────────────────┼───────────────────────────────┤
 │ 🛒 បង់ប្រាក់រហ័ស               │ ⚠️ រាយការណ៍ទំនិញខូច            │
 └───────────────────────────────┴───────────────────────────────┘
+
+ `````
+
 ## 🔄 2. Dynamic Transaction Lifecycle (No-Typing Workflow)
 The structural flow diagram below outlines the system processing lifecycle when executing item checks, cart accumulation, and point-of-sale (POS) settlement entirely via UI buttons:
 graph TD
@@ -68,7 +71,10 @@ graph TD
         RaceCondition -->|No - Safe Loop| DB_Commit[Execute Database State Update]
     end
     
-    DB_Commit -->|9. Refresh UI via editMessageText| TargetReply([🎉 Receipt Compiled Successfully!])
+    DB_Commit -->|9. Refresh UI via editMessageText| TargetReply([🎉 Receipt Compiled Successfully!]
+
+ `````
+
 ## 🛡️ 3. Architectural Verification Checklist (For Academic Audit)
 Elimination of Typed Arguments: Users are completely restricted from passing open string parameters for catalog lookups. All selection loops are safely executed via compact inline tokenized objects (action_name:target_id).
 
