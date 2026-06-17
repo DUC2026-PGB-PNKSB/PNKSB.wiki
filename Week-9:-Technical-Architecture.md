@@ -10,23 +10,28 @@ Our codebase consolidates processing logic directly inside the presentation cont
 
 SmartStockBot/
 ├── bot/                           # កូដស្នូលរបស់ Telegram Bot
-│   ├── database/
-│   │   └── supabase_client.py     # មុខងារទាក់ទងនឹង Database (Supabase)
-│   ├── handlers/                  # គ្រប់គ្រងការបញ្ជា (Owner, Staff, Common)
-│   │   ├── base_handlers.py
+│   ├── background_tasks/          # ភារកិច្ចដំណើរការនៅផ្ទៃខាងក្រោយ
+│   │   └── low_stock_alert.py     # ពិនិត្យ និងជូនដំណឹងពេលទំនិញជិតអស់ពីស្តុក
+│   ├── database/                  # មុខងារទាក់ទងនឹង Database (Data Access Layer)
+│   │   └── supabase_client.py     # ភ្ជាប់ និងទាញទិន្នន័យផ្ទាល់ពី Supabase
+│   ├── handlers/                  # គ្រប់គ្រងការបញ្ជា និងលំហូរការងារ (Presentation Layer)
+│   │   ├── base_handlers.py       # គ្រប់គ្រងការបញ្ជាទូទៅ (General Commands)
 │   │   ├── owner_handlers.py      # រៀបចំរបាយការណ៍ និងការបញ្ជារបស់ Owner
-│   │   └── staff_handlers.py
-│   ├── middlewares/               # គ្រប់គ្រងសិទ្ធិអ្នកប្រើប្រាស់
-│   └── ui/                        # រៀបចំ Keyboards នៅក្នុង Bot
-├── webapp/                        # កូដ Telegram Mini App (React)
+│   │   └── staff_handlers.py      # គ្រប់គ្រងការលក់ និងការបញ្ជារបស់ Staff (POS)
+│   ├── middlewares/               # គ្រប់គ្រង និងពិនិត្យសិទ្ធិអ្នកប្រើប្រាស់ (RBAC)
+│   ├── ui/                        # រៀបចំផ្ទាំងរចនាបទ និង Keyboards នៅក្នុង Bot
+│   ├── utils/                     # អនុគមន៍ជំនួយទូទៅ (Helper Functions)
+│   ├── config.py                  # ឯកសារកំណត់ទម្រង់ប្រព័ន្ធ (Environment Variables)
+│   └── main.py                    # កន្លែងប្រមូលផ្តុំ និងបង្កើត Routers របស់ Bot
+├── webapp/                        # កូដ Telegram Mini App (React Front-end)
 │   └── src/
-│       ├── App.jsx                # ផ្ទាំងផ្លាស់ប្តូរ (Router)
-│       ├── Dashboard.jsx          # ផ្ទាំង Owner
-│       ├── POS.jsx                # ផ្ទាំង Staff
-│       └── index.css              # រចនាបទ UI
-├── run_polling.py                 # ឯកសារសម្រាប់ចាប់ផ្តើមដំណើរការ Bot
-├── schema.sql                     # ទម្រង់ Database Tables
-└── README.md                      # ឯកសារជំនួយ
+│       ├── App.jsx                # ផ្ទាំងផ្លាស់ប្តូរទំព័រចម្បង (Router)
+│       ├── Dashboard.jsx          # ផ្ទាំងគ្រប់គ្រង និងមើលទិន្នន័យសម្រាប់ Owner
+│       ├── POS.jsx                # ផ្ទាំងលក់ទំនិញលឿនសម្រាប់ Staff
+│       └── index.css              # ឯកសាររចនាបទ UI របស់ Mini App
+├── run_polling.py                 # ឯកសារចម្បងសម្រាប់ចាប់ផ្តើមដំណើរការ Bot (Bootstrap)
+├── schema.sql                     # ទម្រង់រចនាសម្ព័ន្ធតារាង Database Tables (DDL)
+└── README.md                      # ឯកសារណែនាំពីការដំឡើង និងប្រើប្រាស់គម្រោង
 
 
 ---
