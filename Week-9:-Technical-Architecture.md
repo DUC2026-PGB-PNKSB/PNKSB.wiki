@@ -8,6 +8,7 @@ This page documents the technical architectural refactoring of **SmartStockBot**
 
 Our codebase consolidates processing logic directly inside the presentation context (`bot/handlers/`) to maintain an agile framework execution loop. Below is the exact structural architecture matching our live project deployment:
 
+```text
 SmartStockBot/
 ├── bot/                           # កូដស្នូលរបស់ Telegram Bot
 │   ├── background_tasks/          # ភារកិច្ចដំណើរការនៅផ្ទៃខាងក្រោយ
@@ -32,15 +33,10 @@ SmartStockBot/
 ├── run_polling.py                 # ឯកសារចម្បងសម្រាប់ចាប់ផ្តើមដំណើរការ Bot (Bootstrap)
 ├── schema.sql                     # ទម្រង់រចនាសម្ព័ន្ធតារាង Database Tables (DDL)
 └── README.md                      # ឯកសារណែនាំពីការដំឡើង និងប្រើប្រាស់គម្រោង
+🔄 2. Interaction Lifecycle & Logic Processing Flow
+The flowchart below displays how transaction records are captured, parsed, and calculated within the unified state execution architecture inside owner_handlers.py:
 
-
----
-
-## 🔄 2. Interaction Lifecycle & Logic Processing Flow
-
-The flowchart below displays how transaction records are captured, parsed, and calculated within the unified state execution architecture inside `owner_handlers.py`:
-
-```mermaid
+Code snippet
 graph TD
     User([🧑 Owner / Store Management]) -->|1. Presses 📊 របាយការណ៍ប្រចាំថ្ងៃ| Router[bot/handlers/owner_handlers.py]
     
