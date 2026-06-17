@@ -53,6 +53,7 @@ When authorized under the **Staff** security state context, the bot structural l
 ## 🔄 2. Dynamic Transaction Lifecycle (No-Typing Workflow)
 The structural flow diagram below outlines the system processing lifecycle when executing item checks, cart accumulation, and point-of-sale (POS) settlement entirely via UI buttons:
 
+````
 
 graph TD
     User([🧑 User Session]) -->|1. Presses '🔍 ស្វែងរក / ពិនិត្យស្តុក'| ReplyKB[Reply Keyboard Event]
