@@ -26,10 +26,13 @@ SmartStockBot/
 ├── run_polling.py                 # ឯកសារសម្រាប់ចាប់ផ្តើមដំណើរការ Bot
 ├── schema.sql                     # ទម្រង់ Database Tables
 └── README.md                      # ឯកសារជំនួយ
+---
 
 ## 🔄 2. Interaction Lifecycle & Logic Processing Flow
 
 The flowchart below displays how transaction records are captured, parsed, and calculated within the unified state execution architecture inside `owner_handlers.py`:
+
+```mermaid
 graph TD
     User([🧑 Owner / Store Management]) -->|1. Presses '📊 របាយការណ៍ប្រចាំថ្ងៃ'| Router[bot/handlers/owner_handlers.py]
     
