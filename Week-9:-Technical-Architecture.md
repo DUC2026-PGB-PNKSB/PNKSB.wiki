@@ -36,11 +36,10 @@ SmartStockBot/
  `````
 
 ## 🔄 2. Interaction Lifecycle & Logic Processing Flow
-The flowchart below displays how transaction records are captured, parsed, and calculated within the unified state execution architecture inside owner_handlers.py:
 
----
+The flowchart below displays how transaction records are captured, parsed, and calculated within the unified state execution architecture inside `owner_handlers.py`:
 
-Code snippet
+```mermaid
 graph TD
     User([🧑 Owner / Store Management]) -->|1. Presses 📊 របាយការណ៍ប្រចាំថ្ងៃ| Router[bot/handlers/owner_handlers.py]
     
