@@ -48,13 +48,13 @@ When authorized under the **Staff** security state context, the bot structural l
 │ 🛒 បង់ប្រាក់រហ័ស               │ ⚠️ រាយការណ៍ទំនិញខូច            │
 └───────────────────────────────┴───────────────────────────────┘
 
- `````
+```
 
-## 🔄 2. Dynamic Transaction Lifecycle (No-Typing Workflow)
+ ## 🔄 2. Dynamic Transaction Lifecycle (No-Typing Workflow)
+
 The structural flow diagram below outlines the system processing lifecycle when executing item checks, cart accumulation, and point-of-sale (POS) settlement entirely via UI buttons:
 
-````
-
+```mermaid
 graph TD
     User([🧑 User Session]) -->|1. Presses '🔍 ស្វែងរក / ពិនិត្យស្តុក'| ReplyKB[Reply Keyboard Event]
     ReplyKB -->|2. Triggers Multi-Row Query| Handler[staff_handlers.py / owner_handlers.py]
@@ -74,8 +74,7 @@ graph TD
         RaceCondition -->|No - Safe Loop| DB_Commit[Execute Database State Update]
     end
     
-    DB_Commit -->|9. Refresh UI via editMessageText| TargetReply([🎉 Receipt Compiled Successfully!]
-
+    DB_Commit -->|9. Refresh UI via editMessageText| TargetReply([🎉 Receipt Compiled Successfully!])
  ````
 
 ## 🛡️ 3. Architectural Verification Checklist (For Academic Audit)
