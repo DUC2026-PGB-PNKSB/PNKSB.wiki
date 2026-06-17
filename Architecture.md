@@ -73,7 +73,7 @@ erDiagram
     BRANCHES ||--o{ DEFECT_LOGS : "isolates"
     USERS ||--o{ DEFECT_LOGS : "reports"
 
-# 🏛️ Week 9: Technical Architecture & Service Layer Refactoring
+# Week 9: Technical Architecture & Service Layer Refactoring
 
 This page documents the technical architectural refactoring of **SmartStockBot** for Week 9, focusing on migrating from a coupled interaction router into an enterprise-standard **Separation of Concerns (SoC)** model. Core computations, mathematical aggregations, and file serialization routines have been decoupled from message routing mechanisms to enforce system stability and maintainable execution paths.
 
